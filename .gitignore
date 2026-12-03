@@ -16,3 +16,10 @@ application/logs/*
 !application/logs/index.html
 !application/logs/.htaccess
 /vendor/
+
+# local env & OS/IDE
+.env
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
